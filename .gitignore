@@ -1,0 +1,16 @@
+# Block dependencies for both projects
+next-app/node_modules/
+socket-server/node_modules/
+
+# Next.js build output
+next-app/.next/
+next-app/out/
+
+# Environment secrets (Crucial!)
+next-app/.env
+next-app/.env.local
+socket-server/.env
+
+# OS specific files
+.DS_Store
+Thumbs.db
